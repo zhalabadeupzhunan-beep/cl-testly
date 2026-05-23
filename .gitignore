@@ -1,0 +1,20 @@
+# Compiled Lisp files
+*.fasl
+*.lx64fsl
+*.lx32fsl
+*.dx64fsl
+*.dx32fsl
+
+# SBCL specific
+*.sbcl-warnings
+
+# Editor files
+*~
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# OS generated
+.DS_Store
+Thumbs.db
